@@ -15,7 +15,7 @@ Download the files from this repository via Releases. Extract the files into a f
 
 ## Important Information
 
-The `id.txt` file stores your access ID. To get an ID contact me.
+The `id.txt` file stores your access ID and is created automatically when you start the app. To get an ID, contact me.
 
 This project is unofficial and provided as-is. It is not affiliated with TMDb, Marvel, or third-party streaming or video providers. Availability and playback in third-party embeds are not guaranteed.
 
