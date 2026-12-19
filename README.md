@@ -19,4 +19,6 @@ The `id.txt` file stores your access ID and is created automatically when you st
 
 This project is unofficial and provided as-is. It is not affiliated with TMDb, Marvel, or third-party streaming or video providers. Availability and playback in third-party embeds are not guaranteed.
 
+Your antivirus or Windows Defender may flag this .exe file as a false positive (this is common with PyInstaller-built applications).
+
 If you run into issues, feel free to report them in the GitHub **Issues** tab and I may check them when possible.
